@@ -1,7 +1,7 @@
 import csv
 from collections import defaultdict
 from pathlib import Path
-from statistics import mean
+from statistics import mean     
 
 CSV_FILE = Path(__file__).with_name("monitor.csv")
 

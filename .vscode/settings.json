@@ -4,6 +4,12 @@
             "path": "PlayGround/Examples/E1T0UK~E",
             "envManager": "ms-python.python:venv",
             "packageManager": "ms-python.python:pip"
+        },
+        {
+            "path": "raspi-agent/test_analyze.py",
+            "envManager": "ms-python.python:venv",
+            "packageManager": "ms-python.python:pip"
         }
-    ]
+    ],
+    "python-envs.defaultEnvManager": "ms-python.python:venv"
 }

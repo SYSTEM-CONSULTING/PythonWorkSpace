@@ -5,6 +5,25 @@
     "version": "0.2.0",
     "configurations": [
         {
+            "name": "Python Debugger: Current File",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${file}",
+            "console": "integratedTerminal"
+        },
+        {
+            "args": [
+                "--extensionDevelopmentPath=${workspaceFolder}"
+            ],
+            "name": "Launch Extension",
+            "outFiles": [
+                "${workspaceFolder}/out/**/*.js"
+            ],
+            "preLaunchTask": "npm",
+            "request": "launch",
+            "type": "extensionHost"
+        },
+        {
             "name": "Python: Flask",
             "type": "python",
             "request": "launch",
@@ -16,8 +35,10 @@
             },
             "args": [
                 "run",
-                "--host","0.0.0.0",
-                "--port","9000",
+                "--host",
+                "0.0.0.0",
+                "--port",
+                "9000",
                 "--no-debugger",
                 "--no-reload"
             ],
